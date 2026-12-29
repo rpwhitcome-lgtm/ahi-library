@@ -31,7 +31,7 @@ section{padding-block:42px;border-bottom:1px solid var(--rule)}#index{padding-bl
 #autoMore{width:19px;height:19px;min-height:0;margin:0;accent-color:var(--action)}#returnSearch{margin-inline-start:auto}#index:not(.reading) #returnSearch{visibility:hidden}.pager{justify-content:center}#more{margin:22px 0 0}
 .entry{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center;padding:19px 3px;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}
 .entry a{display:block;width:fit-content;text-decoration:none;scroll-margin-top:72px}.entry a:hover,.entry a:focus-visible{text-decoration:underline}
-.entry b{font:650 1.22rem/1.36 system-ui,sans-serif;letter-spacing:-.012em}.entry small{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 12px;font-size:.94rem;line-height:1.5;color:var(--text);margin-top:6px}.entry small bdi{font-weight:600}.entry small strong{color:var(--accent)}
+.entry b{font:650 1.22rem/1.36 system-ui,sans-serif;letter-spacing:-.012em}.entry small{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 12px;font-size:.94rem;line-height:1.5;color:var(--text);margin-top:6px}.entry small bdi{font-weight:600}.entry:has(>span[hidden]){grid-template-columns:minmax(0,1fr)}.entry small strong{color:var(--accent)}
 .entry>span{color:var(--text);font-size:.915rem;line-height:1.4;font-weight:550;max-width:23ch;font-variant-numeric:tabular-nums;text-align:end}
 .entry .notice,.entry .related{font-size:.94rem;font-weight:600;text-decoration:underline;color:var(--accent);margin-top:6px}
 .entry.clip{grid-template-columns:172px minmax(0,1fr) auto;gap:22px;padding-block:18px}
@@ -51,14 +51,14 @@ html:is([lang=hi],[lang=ar]) :is(h1,h2,h3,.eyebrow,.worldTitle){letter-spacing:n
 @media(max-width:740px){.hero{display:block;padding:25px 0}.eyebrow{font-size:.72rem;margin-bottom:8px}h1{font-size:clamp(2.15rem,9.3vw,3rem)}.worldTitle{font-size:1.64rem;margin-top:5px}.collections{margin-top:22px;gap:9px}.collections a{min-height:60px;font-size:.97rem;padding:10px}.collections svg{width:22px;height:22px}#index,section{padding-block:25px}h2{font-size:1.9rem}#index .tools,#gtools,#vtools{gap:8px}#vtools small{margin:0;width:100%}#index .tools select,#vtools select{font-size:.925rem;padding-inline:9px}#index .tools :is(input,button,select){min-height:46px}#gtools select{width:100%;max-width:100%}
 .entry{grid-template-columns:1fr;gap:5px;padding:16px 0}.entry b{font-size:1.095rem}.entry small{font-size:.9rem;gap:0 8px}.entry>span{font-size:.88rem;max-width:none;text-align:start}.entry.clip{grid-template-columns:minmax(98px,31%) minmax(0,1fr);gap:5px 12px;align-items:start}.clip .watch{grid-row:1 / 3}.clip>span{grid-column:2}.clip b{font-size:1.04rem}.clip small{margin-top:4px}.thumb:after{font-size:10px;line-height:20px;width:21px;height:21px;bottom:4px;inset-inline-start:4px}
 .resultBar{gap:2px 12px}#autoLabel,#total,#returnSearch{font-size:.86rem}#download{padding-inline:0}.brand{font-size:1.4rem;gap:6px}header select,#mode{font-size:.88rem;padding:8px}header{gap:6px 9px}nav{gap:0 14px}nav a{font-size:.91rem}.indexHead{margin-bottom:12px}details,#posting{padding:16px!important}.flex{gap:10px}}
-@media(max-width:520px){#index .tools select{flex:1 1 42%}#resetIndex{flex:1 1 auto}#index .tools #mediaLang{flex-basis:53%}#index .tools #kind{flex-basis:31%}#index .tools #resetIndex{padding-inline:10px}header .brand{width:100%;justify-content:center}header{justify-content:center}header nav{justify-content:center}.brand{margin-inline-end:0}.indexHead h2{font-size:1.7rem}.resultBar{gap:3px 8px}.entry a{scroll-margin-top:104px}}
-@media(max-width:380px){#index .tools select{flex-basis:100%!important}.collections a{flex-direction:column;align-items:flex-start}.resultBar{position:relative}#returnSearch{margin-inline-start:0}}
+@media(max-width:520px){#index .tools select{flex:1 1 42%}#resetIndex{flex:1 1 auto}#index .tools #mediaLang{flex:1 1 58%}#index .tools #kind{flex:1 1 100%}#index .tools #resetIndex{padding-inline:10px}header .brand{font-size:1.16rem;gap:5px}header .brand svg{width:27px;height:27px}header{gap:4px 7px}header select{max-width:25%;padding-inline:5px}header nav{justify-content:center}#mode{padding-inline:7px;font-size:.86rem}.indexHead h2{font-size:1.7rem}.resultBar{gap:3px 8px}.entry a{scroll-margin-top:104px}}
+@media(max-width:400px){header .brand{width:100%;justify-content:center;margin-inline-end:0}header{justify-content:center}header select{max-width:46%}.resultBar{position:relative}#index .tools select{flex-basis:100%!important}.collections a{flex-direction:column;align-items:flex-start}.resultBar{position:relative}#returnSearch{margin-inline-start:0}}
 @media print{body>*{display:none!important}body>#notes{display:block!important;width:100%;border:none;padding:0;font-size:12pt}#notes p{min-height:4.2cm;border-bottom:1px solid #777;margin:10px 0}#notes h2{font-size:23pt}#notes a{display:block;overflow-wrap:anywhere;font-size:10pt}}
 </style>
 <a class=skip href="#index" data-t=29></a>
 <header><a class=brand href="#"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><circle fill="#da743b" cx="20" cy="11" r="8"/><path fill="#154d45" d="M1 12q10 0 18 9v17Q11 30 1 30M39 12q-10 0-18 9v17q8-8 18-8"/></svg>AHI Library</a><nav><a href="#letters" data-t=156></a><a href="#volunteer" data-t=203></a><a href="#care" data-t=2></a><a href="#report" data-t=83></a></nav><select id="lang" aria-label="Language"><option>English</option><option>Español</option><option>Français</option><option>Português</option><option>Deutsch</option><option>हिन्दी</option><option>العربية</option></select><button id=mode data-t=132></button></header>
 <main><div class=band><div class=hero>
-<div><span class=eyebrow data-t=4></span><h1><span data-t=5></span><span class=worldTitle data-t=6></span></h1></div>
+<div><span class=eyebrow data-t=4></span><h1><span data-t=5></span> <span class=worldTitle data-t=6></span></h1></div>
 <div class=collections><a data-browse href="#articles"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true"><path d="M5 5h14v14a2 2 0 0 0 4 0V9h-4M5 5v14c0 1.1-.9 2-2 2h18M5 9H1v10a2 2 0 0 0 2 2M9 9h6M9 13h6M9 17h3"/></svg><span data-t=129></span></a>
 <a data-browse href="#videos"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true"><path d="M5 4h14a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3ZM10 9l5 3-5 3Z"/></svg><span data-t=130></span></a>
 <a data-browse href="#governments"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true"><path d="M2 9l10-6 10 6H2ZM5 12v5m4.6-5v5m4.8-5v5m4.6-5v5M3 20h18"/></svg><span data-t=165></span></a>
@@ -521,7 +521,7 @@ function draw(reset=true){
  let details=element('div',languageName(l)+(date?' · '+date:''));details.className='entryMeta';left.append(details)
  let mid=element('div',''),link=element('a','');link.href=url;link.dir='auto';link.hreflang=l;if(l!=='und'&&extra.some(x=>x[4]===url))link.lang=l;link.append(element('b',name+' ↗'));mid.append(link)
  if(f==='y'){
-  let art=element('a','');art.href=url;art.className='watch';art.setAttribute('aria-label',name);art.setAttribute('tabindex','-1');art.setAttribute('aria-hidden','true')
+  let art=element('a','');art.href=url;art.className='watch';art.setAttribute('aria-label',name);art.setAttribute('tabindex','-1')
   art.append(thumb(url,by));row.append(art);mid.append(left)
  }
  if(r){
@@ -530,9 +530,10 @@ function draw(reset=true){
   if(related){let a=element('a',t(182)+' · '+t(170+related[2])+' ↗');a.href=related[7];a.className='related';mid.append(a)}
  }
  if(/38497797|38497822|havanna-syndrom-studie-keine-hirnschaeden|sciencemediacentre.es\/reaccion-no-hay-lesiones|super\.abril\.com\.br\/saude\/sindrome-de-havana|r7\.com\/record-news\/videos\/sindrome-de-havana/.test(url)){let warning=element('a','JAMA · '+t(142)+' ↗');warning.href='https://pubmed.ncbi.nlm.nih.gov/43186221/';warning.className='notice';mid.append(warning)}
- let right=element('span',r?t(170+r[2]):n?n.toLocaleString(langs[lang])+' '+t(139):f==='y'?t(188):label(f))
+ let right=element('span',r?t(170+r[2]):n?n.toLocaleString(langs[lang])+' '+t(139):f==='y'?'':f==='a'?t(129):label(f))
  if(g==='m')right.append(element('br',''),document.createTextNode(t(192)))
  if(f!=='y')mid.append(left)
+ if(f===type&&!r&&g!=='m'&&f!=='y')right.hidden=true
  row.append(mid,right);$('entries').append(row)
  }
  $('more').hidden=limit>=filtered.length
@@ -602,7 +603,7 @@ function showNext(manual){
  if($('more').hidden)return
  let i=$('entries').children.length
  limit+=16;draw(false)
- if(manual)$('entries').children[i]?.querySelector('div a')?.focus({preventScroll:true})
+ if(manual)$('entries').children[i]?.querySelector('a:not(.watch)')?.focus()
 }
 $('more').onclick=()=>showNext(true)
 $('returnSearch').onclick=()=>{$('index').scrollIntoView();$('lookup').focus({preventScroll:true})}
